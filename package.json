@@ -1,0 +1,10 @@
+{
+  "name": "practical-02-library-manager",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Консольний менеджер бібліотеки книг на чистому JavaScript",
+  "scripts": {
+    "start": "node library_manager.js"
+  }
+}
+
